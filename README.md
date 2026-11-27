@@ -80,6 +80,8 @@ Author
 Hussein Zaid Al-Otoum
 
 Data Science and Artificial Intelligence Student
+## Kaggle Notebook
+[View Notebook on Kaggle](https://www.kaggle.com/code/husseinotoum/notebook03f9abd56c)
 
 Conclusion
 
